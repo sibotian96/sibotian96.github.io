@@ -160,6 +160,8 @@
     color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 40%, transparent);
     background: color-mix(in srgb, var(--c) 8%, transparent);
   }
+  a.chip { text-decoration: none; transition: background .15s, color .15s; }
+  a.chip:hover { background: var(--c); color: var(--bg); text-decoration: none; }
 
   /* News */
   .news {
@@ -256,15 +258,12 @@
       <p>
         I received my Ph.D. in Mechanical Engineering from
         <a href="https://www.tamu.edu/" target="_blank" rel="noopener">Texas A&amp;M University</a>,
-        advised by Prof. Xiao Liang and Prof. Minghui Zheng. My research aims to advance
+        advised by <a href="https://engineering.tamu.edu/civil/profiles/liang-xiao.html" target="_blank" rel="noopener">Prof. Xiao Liang</a> and <a href="https://engineering.tamu.edu/mechanical/profiles/zheng-minghui.html" target="_blank" rel="noopener">Prof. Minghui Zheng</a>. My research aims to advance
         <strong>human-aware physical AI</strong> for <strong>reliable and adaptive robot autonomy</strong> in
         <strong>smart manufacturing and remanufacturing</strong>. I develop intelligent robotic systems that can understand
         human activities, adapt to changing products and environments, and perform complex physical tasks with precision,
-        safety, and reliability.
-      </p>
-      <p>
-        Previously, I received my M.S. from the University of California, San Diego and my B.E. from
-        Dalian University of Technology.
+        safety, and reliability. Previously, I received my M.S. from the University of California, San Diego and my B.E.
+        from Dalian University of Technology.
       </p>
       <div class="social">
         <a href="mailto:sibotian@tamu.edu">
@@ -301,7 +300,7 @@
         <p class="q">Direction 1</p>
         <h4>Human Behavior Understanding and Prediction</h4>
         <p>Enabling robots to understand human activities, infer intentions and task objectives, and anticipate future behaviors in shared workspaces, accounting for uncertainty and ongoing human-robot interactions.</p>
-        <div class="chips"><span class="chip">PrediFlow</span><span class="chip">SwiftDiff</span><span class="chip">TransFusion</span></div>
+        <div class="chips"><a class="chip" href="https://ieeexplore.ieee.org/document/11789636" target="_blank" rel="noopener">PrediFlow</a><a class="chip" href="https://ieeexplore.ieee.org/document/11214204" target="_blank" rel="noopener">SwiftDiff</a><a class="chip" href="https://ieeexplore.ieee.org/document/10530938" target="_blank" rel="noopener">TransFusion</a></div>
       </div>
       <div class="theme" style="--c: var(--c2)">
         <a class="media" href="assets/video/neurraft.mp4" target="_blank" rel="noopener" title="Open full video">
@@ -310,7 +309,7 @@
         <p class="q">Direction 2</p>
         <h4>Reliable and Adaptive Robot Motion Planning and Decision-Making</h4>
         <p>Enabling robots to make safe, efficient, and reliable decisions and adapt their actions to dynamic environments, changing task requirements, physical constraints, and human behaviors.</p>
-        <div class="chips"><span class="chip">NeurRAFT</span><span class="chip">Flow-matching warm starter</span></div>
+        <div class="chips"><a class="chip" href="https://neurraft.github.io/" target="_blank" rel="noopener">NeurRAFT</a><a class="chip" href="https://ieeexplore.ieee.org/document/11615892" target="_blank" rel="noopener">Flow-matching warm starter</a></div>
       </div>
       <div class="theme" style="--c: var(--c3)">
         <!-- Card video: clicking opens the full-width version -->
@@ -320,7 +319,7 @@
         <p class="q">Direction 3</p>
         <h4>Generalizable and Precision-Critical Robotic Manipulation</h4>
         <p>Enabling robots to perform complex physical tasks on diverse and previously unseen products, while adapting to variations in geometry, materials, contact conditions, and operating environments.</p>
-        <div class="chips"><span class="chip">PACER</span><span class="chip">SELF-VLA</span><span class="chip">ADAPT</span></div>
+        <div class="chips"><a class="chip" href="https://adapreferencetree.github.io/" target="_blank" rel="noopener">ADAPT</a><a class="chip" href="https://pacer-corl.github.io/" target="_blank" rel="noopener">PACER</a><a class="chip" href="https://self-vla.github.io/" target="_blank" rel="noopener">SELF-VLA</a></div>
       </div>
     </div>
   </section>
