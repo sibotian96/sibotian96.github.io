@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sibo Tian</title>
-<meta name="description" content="Sibo Tian — Ph.D. in Mechanical Engineering, Texas A&M University. Physical AI and human-robot collaboration for intelligent manufacturing and remanufacturing.">
+<meta name="description" content="Sibo Tian — Ph.D. in Mechanical Engineering, Texas A&M University. Human-aware physical AI for reliable and adaptive robot autonomy in smart manufacturing and remanufacturing.">
 <meta name="author" content="Sibo Tian">
 <meta property="og:title" content="Sibo Tian">
 <meta property="og:description" content="Human-aware physical AI for reliable robot autonomy in advanced manufacturing and remanufacturing.">
@@ -151,7 +151,7 @@
     border-radius: 14px; padding: 20px; background: var(--bg); box-shadow: var(--shadow);
     display: flex; flex-direction: column;
   }
-  .theme .q { color: var(--c); font-style: italic; font-weight: 600; margin: 0 0 6px; font-size: 14.5px; }
+  .theme p.q { flex: none; color: var(--c); font-weight: 700; margin: 0 0 6px; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; }
   .theme h4 { margin: 0 0 10px; font-size: 16.5px; line-height: 1.35; }
   .theme p { margin: 0 0 14px; font-size: 14.5px; color: var(--muted); flex: 1; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -256,11 +256,11 @@
       <p>
         I received my Ph.D. in Mechanical Engineering from
         <a href="https://www.tamu.edu/" target="_blank" rel="noopener">Texas A&amp;M University</a>,
-        advised by Prof. Xiao Liang and Prof. Minghui Zheng. My research lies at the intersection of
-        <strong>robotics</strong>, <strong>machine learning</strong>, and <strong>manufacturing</strong>, with a focus on
-        <strong>physical AI</strong> and <strong>human-robot collaboration</strong> for intelligent manufacturing and remanufacturing.
-        I develop learning-based algorithms for embodied robotic systems and validate them on real robots performing
-        manufacturing and disassembly tasks.
+        advised by Prof. Xiao Liang and Prof. Minghui Zheng. My research aims to advance
+        <strong>human-aware physical AI</strong> for <strong>reliable and adaptive robot autonomy</strong> in
+        <strong>smart manufacturing and remanufacturing</strong>. I develop intelligent robotic systems that can understand
+        human activities, adapt to changing products and environments, and perform complex physical tasks with precision,
+        safety, and reliability.
       </p>
       <p>
         Previously, I received my M.S. from the University of California, San Diego and my B.E. from
@@ -289,27 +289,27 @@
   <section id="research">
     <h2>Research</h2>
     <p class="lead">
-      My goal is <strong>reliable robot autonomy, powered by human-aware physical AI</strong>, for advanced manufacturing
-      and remanufacturing. Growing product customization and electronic waste make automation hard to scale; I work on giving
-      robots an embodied "brain" that can answer three questions in real time.
+      By integrating <strong>foundation models, machine learning, optimization, and insights from cognitive science</strong>,
+      I seek to bridge intelligent decision-making and physical interaction, with an emphasis on real-world robotic systems.
+      My research focuses on three directions.
     </p>
     <div class="themes">
       <div class="theme" style="--c: var(--c1)">
         <a class="media" href="assets/video/prediflow.mp4" target="_blank" rel="noopener" title="Open full video">
           <video src="assets/video/prediflow.mp4" poster="assets/video/prediflow.jpg" autoplay muted loop playsinline preload="metadata"></video>
         </a>
-        <p class="q">How can robots understand and anticipate human behavior?</p>
-        <h4>Human Behavior Understanding &amp; Prediction under Uncertainty</h4>
-        <p>Uncertainty-aware models that infer human intent and predict diverse, realistic motion in real time, with awareness of context and inter-agent interaction.</p>
+        <p class="q">Direction 1</p>
+        <h4>Human Behavior Understanding and Prediction</h4>
+        <p>Enabling robots to understand human activities, infer intentions and task objectives, and anticipate future behaviors in shared workspaces, accounting for uncertainty and ongoing human-robot interactions.</p>
         <div class="chips"><span class="chip">PrediFlow</span><span class="chip">SwiftDiff</span><span class="chip">TransFusion</span></div>
       </div>
       <div class="theme" style="--c: var(--c2)">
         <a class="media" href="assets/video/neurraft.mp4" target="_blank" rel="noopener" title="Open full video">
           <video src="assets/video/neurraft.mp4" poster="assets/video/neurraft.jpg" autoplay muted loop playsinline preload="metadata"></video>
         </a>
-        <p class="q">How can robots plan reliable actions under uncertainty?</p>
-        <h4>Reliable &amp; Adaptive Motion Planning in Shared Environments</h4>
-        <p>Generative motion planners that combine flow matching with optimization and preference tuning for fast, collision-free motion in cluttered, human-occupied workspaces.</p>
+        <p class="q">Direction 2</p>
+        <h4>Reliable and Adaptive Robot Motion Planning and Decision-Making</h4>
+        <p>Enabling robots to make safe, efficient, and reliable decisions and adapt their actions to dynamic environments, changing task requirements, physical constraints, and human behaviors.</p>
         <div class="chips"><span class="chip">NeurRAFT</span><span class="chip">Flow-matching warm start</span></div>
       </div>
       <div class="theme" style="--c: var(--c3)">
@@ -317,9 +317,9 @@
         <a class="media" href="assets/video/vla_disassembly.mp4" target="_blank" rel="noopener" title="Open full video">
           <video src="assets/video/vla_disassembly.mp4" poster="assets/video/vla_disassembly.jpg" autoplay muted loop playsinline preload="metadata"></video>
         </a>
-        <p class="q">How can robots execute precise, contact-rich tasks and adapt?</p>
-        <h4>Foundation Models for Precision-Critical Manipulation</h4>
-        <p>Adapting vision-language-action models to precision-critical disassembly through preference-based post-training, human corrections, and skill-enhanced agentic frameworks.</p>
+        <p class="q">Direction 3</p>
+        <h4>Generalizable and Precision-Critical Robotic Manipulation</h4>
+        <p>Enabling robots to perform complex physical tasks on diverse and previously unseen products, while adapting to variations in geometry, materials, contact conditions, and operating environments.</p>
         <div class="chips"><span class="chip">PACER</span><span class="chip">SELF-VLA</span><span class="chip">VLA post-training</span></div>
       </div>
     </div>
