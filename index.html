@@ -18,6 +18,9 @@
     } catch (e) {}
   })();
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #ffffff;
@@ -82,7 +85,14 @@
     border-bottom: 1px solid var(--border);
   }
   nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
-  nav .brand { white-space: nowrap; font-weight: 700; color: var(--text); letter-spacing: .2px; }
+  nav .brand {
+    position: relative; display: inline-block; white-space: nowrap; color: var(--text);
+    font-family: "Nothing You Could Do", "Bradley Hand", "Segoe Script", cursive; font-weight: 400;
+    font-size: 25px; line-height: 1; padding-bottom: 6px; transform: rotate(-3deg);
+  }
+  nav .brand:hover { text-decoration: none; color: var(--accent); }
+  nav .brand svg { position: absolute; left: -2px; right: -6px; bottom: 0; width: calc(100% + 8px); height: 8px; overflow: visible; }
+  nav .brand svg path { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; }
   nav .links { display: flex; align-items: center; gap: 4px; }
   nav .links a { color: var(--muted); padding: 6px 10px; border-radius: 8px; font-size: 14.5px; }
   nav .links a:hover { color: var(--accent); background: var(--accent-soft); text-decoration: none; }
@@ -219,7 +229,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top">Sibo Tian</a>
+    <a class="brand" href="#top" aria-label="Sibo Tian, home">Sibo Tian<svg viewBox="0 0 106 8" preserveAspectRatio="none" aria-hidden="true"><path d="M1 6C31 2 75 0 104 5"/></svg></a>
     <div class="links">
       <a href="#research">Research</a>
       <a href="#news" class="opt">News</a>
