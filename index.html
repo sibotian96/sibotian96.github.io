@@ -340,10 +340,6 @@
     <h2>Publications</h2>
     <div class="filters" id="filters">
       <button data-f="all" class="on">All</button>
-      <button data-f="first">First author</button>
-      <button data-f="preprint">Preprints</button>
-      <button data-f="journal">Journal</button>
-      <button data-f="conference">Conference</button>
     </div>
     <p class="note">* Equal contribution. See also my <a href="https://scholar.google.com/citations?user=fv-tcZIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> profile.</p>
     <div id="pubs"></div>
@@ -367,23 +363,24 @@ const PUBS = [
     authors: "S. Tian*, C. Liu*, M. Zheng, X. Liang",
     title: "Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training",
     venue: "arXiv preprint arXiv:2612.13296", extra: "Under review",
-    links: { arXiv: "https://arxiv.org/abs/2612.13296" } },
+    links: { arXiv: "https://arxiv.org/abs/2612.13296", Website: "https://adapreferencetree.github.io/" } },
   { type: "preprint", tag: "arXiv", year: 2026,
     authors: "S. Tian, C. Liu, M. Zheng, X. Liang",
     title: "NeurRAFT: Robot Motion Planning via Anchor-Level Flow Matching with Clearance-Aware Preference Tuning",
     venue: "arXiv preprint arXiv:2608.24026", extra: "Under review",
-    links: { arXiv: "https://arxiv.org/abs/2608.24026" } },
+    links: { arXiv: "https://arxiv.org/abs/2608.24026", Website: "https://neurraft.github.io/" } },
   { type: "preprint", tag: "arXiv", year: 2026,
     authors: "C. Liu, S. Tian, X. Liang, M. Zheng",
     title: "SELF-VLA: A Skill Enhanced Agentic Vision-Language-Action Framework for Contact-Rich Disassembly",
     venue: "arXiv preprint arXiv:2603.11080", extra: "Under review",
-    links: { arXiv: "https://arxiv.org/abs/2603.11080" } },
+    links: { arXiv: "https://arxiv.org/abs/2603.11080", Website: "https://self-vla.github.io/" } },
 
   // ---- Conference ----
   { type: "conference", tag: "CoRL", year: 2026,
     authors: "C. Liu, S. Tian, L. Gong, Z. Fan, J. Li, X. Liang, M. Zheng",
     title: "PACER: Process-Aware VLA Policy Learning from Human Corrections for Robotic Disassembly",
-    venue: "Conference on Robot Learning (CoRL)", extra: "accepted" },
+    venue: "Conference on Robot Learning (CoRL)", extra: "accepted",
+    links: { arXiv: "https://arxiv.org/abs/2610.19248", Website: "https://pacer-corl.github.io/" } },
   { type: "journal", tag: "T-ASE", year: 2026,
     authors: "S. Tian, M. Zheng, X. Liang",
     title: "PrediFlow: A Flow-Based Prediction-Refinement Framework for Real-Time Human Motion Prediction in Human-Robot Collaboration",
