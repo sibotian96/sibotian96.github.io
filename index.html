@@ -338,9 +338,6 @@
   <!-- ===== Publications ===== -->
   <section id="publications">
     <h2>Publications</h2>
-    <div class="filters" id="filters">
-      <button data-f="all" class="on">All</button>
-    </div>
     <p class="note">* Equal contribution. See also my <a href="https://scholar.google.com/citations?user=fv-tcZIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> profile.</p>
     <div id="pubs"></div>
   </section>
@@ -384,15 +381,18 @@ const PUBS = [
   { type: "journal", tag: "T-ASE", year: 2026,
     authors: "S. Tian, M. Zheng, X. Liang",
     title: "PrediFlow: A Flow-Based Prediction-Refinement Framework for Real-Time Human Motion Prediction in Human-Robot Collaboration",
-    venue: "IEEE Transactions on Automation Science and Engineering", extra: "accepted" },
+    venue: "IEEE Transactions on Automation Science and Engineering",
+    links: { Paper: "https://ieeexplore.ieee.org/document/11789636" } },
   { type: "conference", tag: "ACC", year: 2026,
     authors: "S. Tian, X. Liang, S. Behdad, M. Zheng",
     title: "Redefining End-of-Life: Intelligent Automation for Electronics Remanufacturing Systems",
-    venue: "American Control Conference (ACC)" },
+    venue: "American Control Conference (ACC)",
+    links: { Paper: "https://ieeexplore.ieee.org/document/11616422", arXiv: "https://arxiv.org/abs/2604.03066" } },
   { type: "conference", tag: "ACC", year: 2026,
     authors: "S. Tian, M. Zheng, X. Liang",
     title: "Warm-Starting Optimization-Based Motion Planning for Robotic Manipulators via Point Cloud-Conditioned Flow Matching",
-    venue: "American Control Conference (ACC)" },
+    venue: "American Control Conference (ACC)",
+    links: { Paper: "https://ieeexplore.ieee.org/document/11615892", arXiv: "https://arxiv.org/abs/2510.03460" } },
   { type: "conference", tag: "MSEC", year: 2026,
     authors: "C. Liu*, S. Tian*, S. Behdad, X. Liang, M. Zheng",
     title: "Vision-Language-Action Models for Selective Robotic Disassembly: A Case Study on Critical Component Extraction from Desktops",
@@ -477,12 +477,6 @@ function render(filter) {
   }).join("");
 }
 
-document.getElementById("filters").addEventListener("click", e => {
-  const b = e.target.closest("button");
-  if (!b) return;
-  document.querySelectorAll("#filters button").forEach(x => x.classList.toggle("on", x === b));
-  render(b.dataset.f);
-});
 render("all");
 
 // Theme toggle
