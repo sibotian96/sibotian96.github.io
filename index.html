@@ -145,6 +145,13 @@
   .lead strong { color: var(--text); }
 
   /* Research themes */
+  .mfg-banner { position: relative; margin: 0 0 10px; border-radius: 12px; overflow: hidden; background: #0d1117; border: 1px solid var(--border); }
+  .mfg-banner video { display: block; width: 100%; aspect-ratio: 1440 / 330; object-fit: cover; }
+  .mfg-banner .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 18px 12px; color: #fff;
+    background: linear-gradient(transparent, rgba(0,0,0,.78)); }
+  .mfg-banner .cap b { display: block; font-size: 17px; }
+  .mfg-banner .cap span { font-size: 13px; opacity: .9; }
+  .banner-more { font-size: 13.5px; color: var(--muted); margin: 0 0 18px; }
   .themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .theme .media {
     display: block; margin: -20px -20px 16px; aspect-ratio: 16 / 9;
@@ -301,6 +308,11 @@
       I develop physical AI that works alongside people, with an emphasis on deploying it on real-world robotic systems.
       My research focuses on three directions.
     </p>
+    <div class="mfg-banner">
+      <video src="assets/video/testbed_banner.mp4" poster="assets/video/testbed_banner.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <div class="cap"><b>Smart manufacturing and remanufacturing testbed</b><span>Human-robot collaborative disassembly of end-of-life electronics, on real robots</span></div>
+    </div>
+    <p class="banner-more">See also our ACC 2026 tutorial, <a href="https://arxiv.org/abs/2604.03066" target="_blank" rel="noopener">Redefining End-of-Life: Intelligent Automation for Electronics Remanufacturing Systems</a>.</p>
     <div class="themes">
       <div class="theme" style="--c: var(--c1)">
         <a class="media" href="assets/video/prediflow.mp4" target="_blank" rel="noopener" title="Open full video">
