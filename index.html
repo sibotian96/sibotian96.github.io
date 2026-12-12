@@ -153,17 +153,17 @@
   .mfg-banner .cap span { font-size: 13px; opacity: .9; }
   .banner-more { font-size: 13.5px; color: var(--muted); margin: 0 0 18px; }
   .themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .theme .media {
-    display: block; margin: -20px -20px 16px; aspect-ratio: 16 / 9;
-    background: #0d1117; border-radius: 10px 10px 0 0; overflow: hidden;
-  }
+  .theme .media { display: block; aspect-ratio: 16 / 9; background: #0d1117; }
   .theme .media video { width: 100%; height: 100%; object-fit: contain; display: block; }
   .theme {
-    border: 1px solid var(--border); border-top: 4px solid var(--c);
-    border-radius: 14px; padding: 20px; background: var(--bg); box-shadow: var(--shadow);
-    display: flex; flex-direction: column;
+    border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: var(--bg); box-shadow: var(--shadow);
+    display: flex; flex-direction: column; transition: transform .18s, box-shadow .18s;
   }
-  .theme p.q { flex: none; color: var(--c); font-weight: 700; margin: 0 0 6px; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; }
+  .theme:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(16,24,40,.12); }
+  .theme .body { display: flex; flex-direction: column; flex: 1; padding: 16px 20px 20px; }
+  .theme p.q { flex: none; margin: 0 0 4px; display: flex; align-items: center; gap: 10px; }
+  .theme p.q::before { content: attr(data-n); font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: -.02em; color: var(--c); }
+  .theme p.q::after { content: ""; flex: 1; height: 2px; border-radius: 1px; background: color-mix(in srgb, var(--c) 30%, transparent); }
   .theme h4 { margin: 0 0 10px; font-size: 16.5px; line-height: 1.35; }
   .theme p { margin: 0 0 14px; font-size: 14.5px; color: var(--muted); flex: 1; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -303,44 +303,50 @@
   <!-- ===== Research ===== -->
   <section id="research">
     <h2>Research</h2>
-    <p class="lead">
-      By integrating <strong>foundation models, machine learning, optimization, and insights from cognitive science</strong>,
-      I develop physical AI that works alongside people, with an emphasis on deploying it on real-world robotic systems.
-      My research focuses on three directions.
-    </p>
     <div class="mfg-banner">
       <video src="assets/video/testbed_banner.mp4" poster="assets/video/testbed_banner.jpg" autoplay muted loop playsinline preload="metadata"></video>
       <div class="cap"><b>Smart manufacturing and remanufacturing</b><span>Human-robot collaboration, motion planning, and autonomous disassembly of end-of-life electronics, on real robots</span></div>
     </div>
     <p class="banner-more">See also our ACC 2026 tutorial, <a href="https://arxiv.org/abs/2604.03066" target="_blank" rel="noopener">Redefining End-of-Life: Intelligent Automation for Electronics Remanufacturing Systems</a>.</p>
+    <p class="lead">
+      By integrating <strong>foundation models, machine learning, optimization, and insights from cognitive science</strong>,
+      I develop physical AI that works alongside people, with an emphasis on deploying it on real-world robotic systems.
+      My research focuses on three directions.
+    </p>
     <div class="themes">
       <div class="theme" style="--c: var(--c1)">
         <a class="media" href="assets/video/prediflow.mp4" target="_blank" rel="noopener" title="Open full video">
           <video src="assets/video/prediflow.mp4" poster="assets/video/prediflow.jpg" autoplay muted loop playsinline preload="metadata"></video>
         </a>
-        <p class="q">Direction 1</p>
+        <div class="body">
+        <p class="q" data-n="01" aria-label="Direction 1"></p>
         <h4>Human Behavior Understanding and Prediction</h4>
         <p>Enabling robots to understand human activities, infer intentions and task objectives, and anticipate future behaviors in shared workspaces, accounting for uncertainty and ongoing human-robot interactions.</p>
         <div class="chips"><a class="chip" href="https://ieeexplore.ieee.org/document/11789636" target="_blank" rel="noopener">PrediFlow</a><a class="chip" href="https://ieeexplore.ieee.org/document/11214204" target="_blank" rel="noopener">SwiftDiff</a><a class="chip" href="https://ieeexplore.ieee.org/document/10530938" target="_blank" rel="noopener">TransFusion</a></div>
+        </div>
       </div>
       <div class="theme" style="--c: var(--c2)">
         <a class="media" href="assets/video/neurraft.mp4" target="_blank" rel="noopener" title="Open full video">
           <video src="assets/video/neurraft.mp4" poster="assets/video/neurraft.jpg" autoplay muted loop playsinline preload="metadata"></video>
         </a>
-        <p class="q">Direction 2</p>
+        <div class="body">
+        <p class="q" data-n="02" aria-label="Direction 2"></p>
         <h4>Reliable and Adaptive Robot Motion Planning and Decision-Making</h4>
         <p>Enabling robots to make safe, efficient, and reliable decisions and adapt their actions to dynamic environments, changing task requirements, physical constraints, and human behaviors.</p>
         <div class="chips"><a class="chip" href="https://neurraft.github.io/" target="_blank" rel="noopener">NeurRAFT</a><a class="chip" href="https://ieeexplore.ieee.org/document/11615892" target="_blank" rel="noopener">Flow-matching warm starter</a></div>
+        </div>
       </div>
       <div class="theme" style="--c: var(--c3)">
         <!-- Card video: clicking opens the full-width version -->
         <a class="media" href="assets/video/vla_disassembly.mp4" target="_blank" rel="noopener" title="Open full video">
           <video src="assets/video/vla_disassembly.mp4" poster="assets/video/vla_disassembly.jpg" autoplay muted loop playsinline preload="metadata"></video>
         </a>
-        <p class="q">Direction 3</p>
+        <div class="body">
+        <p class="q" data-n="03" aria-label="Direction 3"></p>
         <h4>Generalizable and Precision-Critical Robotic Manipulation</h4>
         <p>Enabling robots to perform complex physical tasks on diverse and previously unseen products, while adapting to variations in geometry, materials, contact conditions, and operating environments.</p>
         <div class="chips"><a class="chip" href="https://adapreferencetree.github.io/" target="_blank" rel="noopener">ADAPT</a><a class="chip" href="https://pacer-corl.github.io/" target="_blank" rel="noopener">PACER</a><a class="chip" href="https://self-vla.github.io/" target="_blank" rel="noopener">SELF-VLA</a></div>
+        </div>
       </div>
     </div>
   </section>
